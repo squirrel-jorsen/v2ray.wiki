@@ -30,7 +30,7 @@ V2Ray 是一个于 Shadowsocks 之后非常好用的代理软件，但是由于 
 
 脚本是开源的，开源地址： https://github.com/233boy/v2ray
 
-功能特点
+**功能特点**
 
     1.支持 V2Ray 多数传输协议
     2.支持 WebSocket + TLS / HTTP/2
@@ -163,7 +163,7 @@ Caddy 配置文件路径：/etc/caddy/Caddyfile
     如果你不是有特别的需求，也不要修改 V2Ray 配置文件
     不过也没事，若你实在想要瞎折腾，出错了的话，你就卸载，然后重装，再出错 ，再卸载，再重装，重复到自己不再想折腾为止。。
 
-WS+TLS / HTTP2
+**WS+TLS / HTTP2**
 
 如果你使用了这两个协议，那么就会使用了脚本自带的 Caddy 集成
 
@@ -175,7 +175,7 @@ WS+TLS / HTTP2
 
 记得重启 Caddy 进程：service caddy restart
 
-Caddy 插件相关
+**Caddy 插件相关**
 
 本脚本集成了 Caddy，但不集成任何 Caddy 插件，如果你需要安装某些 Caddy 插件，你可以使用官方的 Caddy 安装脚本来一键安装。
 本人的脚本集成的 Caddy 的安装路径，跟 Caddy 官方的安装脚本是一致的。所以可以直接安装，不会有任何问题
@@ -191,20 +191,26 @@ V2Ray 客户端配置文件 SOCKS 监听端口为 2333， HTTP 监听端口为 6
 
 可能某些 V2Ray 客户端的选项或描述略有不同，但事实上，此脚本显示的 V2Ray 配置信息已经足够详细，由于客户端的不同，请对号入座。
 
-反馈问题
+**反馈问题**
 
 请先查阅：V2Ray 一键安装脚本疑问集合
 
 Telegram 群组： https://t.me/blog233
 
 Github 反馈： https://github.com/233boy/v2ray/issues
+
 任何有关于 V2Ray 的问题，请自行到 V2Ray 官方反馈。
+
 目前只支持配置一个 V2Ray 账号…一个 Shadowsocks 账号。。不支持 SSR。。
+
 使用国际大厂的 VPS，请自行在安全组 (防火墙) 开放端口和 UDP 协议 (如果你要使用含有 mKCP 的传输协议)
-备份
+
+**备份**
 
 为了避免由于不可抗拒的原因所造成本人主动删除脚本，所以建议请将本脚本 Fork 一份
+
 备份地址： https://github.com/233boy/v2ray/fork
+
 安装方法，确保你已经 Fork 了脚本，将 233boy 修改成你的 Github 用户名
 
 git clone https://github.com/233boy/v2ray -b master
