@@ -1,7 +1,3 @@
-
-V2Ray一键安装脚本
-233boy edited this page on 31 Dec 2019 · 11 revisions
-
 支持 V2Ray 绝大多数传输协议，WebSocket + TLS，HTTP/2，Shadowsocks，动态端口，集成 BBR 和锐速优化等。
 前言
 
@@ -33,9 +29,9 @@ V2Ray 是一个于 Shadowsocks 之后非常好用的代理软件，但是由于 
 脚本是开源的，开源地址： https://github.com/233boy/v2ray
 功能特点
 
-    支持 V2Ray 多数传输协议
-    支持 WebSocket + TLS / HTTP/2
-    支持 动态端口 (WebSocket + TLS，Socks5， HTTP/2 除外)
+    1.支持 V2Ray 多数传输协议
+    2.支持 WebSocket + TLS / HTTP/2
+    3.支持 动态端口 (WebSocket + TLS，Socks5， HTTP/2 除外)
     支持 屏蔽广告
     支持 配置 Shadowsocks
     支持 下载客户端配置文件 (不用 Xshell 也可以下载)
@@ -82,6 +78,7 @@ bash <(curl -s -L https://git.io/v2ray.sh)
 下面是此脚本的一些截图
 
 安装选项
+
 安装 V2Ray
 
 配置 Shadowsocks
