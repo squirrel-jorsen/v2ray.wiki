@@ -159,6 +159,10 @@ Caddy 配置文件路径：/etc/caddy/Caddyfile
 
 脚本配置文件路径: /etc/v2ray/233blog_v2ray_backup.conf
 
+**特别说明**
+
+可以通过vim /etc/v2ray/config.json 编辑和查看配置文件,删除所屏蔽掉网站。编辑好以后:wq保存并退出，然后重启v2ray服务即可。（service v2ray restart）
+
     警告，请不要修改脚本配置文件，免得出错。。
     如果你不是有特别的需求，也不要修改 V2Ray 配置文件
     不过也没事，若你实在想要瞎折腾，出错了的话，你就卸载，然后重装，再出错 ，再卸载，再重装，重复到自己不再想折腾为止。。
