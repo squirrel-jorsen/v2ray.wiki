@@ -7,7 +7,7 @@
 我们的永久域名是：233v2.com (已墙)
 
 此 WIKI 仅作备份使用，内容可能无法与网站保持同步。
-V2Ray 一键安装脚本
+[v2ray 一键安装脚本](https://github.com/233boy/v2ray/wiki#v2ray-%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC)
 
 V2Ray 一键安装脚本
 V2Ray 搭建教程
